@@ -1,0 +1,17 @@
+{
+  "name": "day6",
+  "version": "1.0.0",
+  "description": "chai and backend",
+  "keywords": [
+    "java",
+    "script",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "RANA",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
