@@ -12,11 +12,9 @@ const connectDB = async () => {
                 serverSelectionTimeoutMS: 10000
             }
         );
-
         console.log(
             `MongoDB connected successfully! Host: ${connectionInstance.connection.host}`
         );
-
         return connectionInstance;
 
     } catch (error) {
